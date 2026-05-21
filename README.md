@@ -8,11 +8,6 @@ Horizon_S（代码中也称 Kairos）是一个本地运行的、证据驱动的�
 
 项目当前重点是“可见的推演过程”，而不是只输出一个结论。用户可以看到系统使用了哪些来源、抓取了哪些文档、抽取了哪些 claim、如何生成 forecast item、图谱中的事件关系是什么，以及最终简报保存在哪里。
 
-下载链接：
-通过网盘分享的文件：Horizon_S
-链接: https://pan.baidu.com/s/1uqqeOJXB6HuGW-5OAQ1-PA?pwd=srff 提取码: srff 
---来自百度网盘超级会员v5的分享
-
 ## 项目展示
 
 <div align="center">
